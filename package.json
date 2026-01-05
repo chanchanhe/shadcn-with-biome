@@ -13,7 +13,7 @@
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,json,css,scss,md}": [
-      "pnpm exec biome check --write"
+      "pnpm exec biome check"
     ]
   },
   "dependencies": {
